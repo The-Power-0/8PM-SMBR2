@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/8pm-logo-dark.svg" alt="8PM" width="420">
+</p>
+
 # 8PM SMBR2
 
 **Super Bomberman R 2 v1.3.2 — v0.7 experimental.**
