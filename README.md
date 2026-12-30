@@ -176,3 +176,9 @@ configuration is overwritten. The QR layout is optional.
 `patch.json` contains the annotated replacement words for the latest patch (234 records), not the original game binary. `build.py` checks the SHA-256 of the original IPS and creates an install ZIP with the same patch and QR layout. Run `python build.py` and `python test_bridge.py` with Python 3. See [CONTROLLER-MAPPING.md](CONTROLLER-MAPPING.md) for the shared profile.
 
 Only the latest version is distributed. No game binaries, saves or machine-specific settings are included. Use a legally obtained copy. This is an unofficial offline multiplayer mod, not affiliated with Konami.
+
+## License and attribution
+
+The copyrightable project-authored software contributions are offered under [GPL-3.0-only](LICENSE). Third-party materials retain their own terms. See [NOTICE](NOTICE), [third-party notices](THIRD_PARTY_NOTICES.md), [asset provenance](ASSET_PROVENANCE.md), [project identity](TRADEMARKS.md), and [contribution guidance](CONTRIBUTING.md). This license does not grant rights to the games, their assets, third-party trademarks or material the project does not own. See the [family licensing policy](https://github.com/The-Power-0/The-Power-0/blob/main/LICENSING.md).
+
+Future install ZIPs include the license and provenance notices plus the editable patch source under `source/`. Existing version tags and previously published files remain unchanged.

@@ -53,6 +53,16 @@ def build(output):
         "README.md": (ROOT / "README.md").read_bytes(),
         "CONTROLLER-MAPPING.md": (ROOT / "CONTROLLER-MAPPING.md").read_bytes(),
     }
+    # Include license/provenance with each install package and provide the
+    # preferred editable patch source and build tooling in the same archive.
+    legal = ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md",
+             "ASSET_PROVENANCE.md", "TRADEMARKS.md", "CONTRIBUTING.md")
+    for filename in legal:
+        paths[filename] = (ROOT / filename).read_bytes()
+    source_files = ("build.py", "patch.json", "qr-controller.html",
+                    "README.md", "CONTROLLER-MAPPING.md") + ("test_bridge.py",)
+    for filename in source_files + legal:
+        paths["source/" + filename] = (ROOT / filename).read_bytes()
     with ZipFile(asset, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
         for name, data in sorted(paths.items()):
             info = ZipInfo(name, (2026, 12, 29, 0, 0, 0))
