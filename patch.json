@@ -1,0 +1,1183 @@
+{
+  "project": "8PM SMBR2",
+  "version": "0.7",
+  "format": "IPS32",
+  "build_id": "68878C9E795F000A25D8A6E3D786B48400000000000000000000000000000000",
+  "file_offset_bias": 256,
+  "patch_sha256": "f69b256315667b7f145a9f55188869b5a30439618c9213c0174945d4d4118844",
+  "archive": "8PM-SMBR2-v0.7.zip",
+  "mod_folder": "Super Bomberman R 2 Auto8 Joy-Con",
+  "qr_layout": "Super-Bomberman-R2-Auto8-QR-controller.html",
+  "records": [
+    {
+      "address": "0x017E100C",
+      "replacement": "0x52800802",
+      "description": "Offline member submit: normalized physical button trigger"
+    },
+    {
+      "address": "0x017E1014",
+      "replacement": "0x52810021",
+      "description": "Offline member submit: any player raw trigger"
+    },
+    {
+      "address": "0x017E1750",
+      "replacement": "0xA9BD7BFD",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1754",
+      "replacement": "0xF9000BF5",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1758",
+      "replacement": "0x910003FD",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E175C",
+      "replacement": "0xA9024FF4",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1760",
+      "replacement": "0xAA0003F3",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1764",
+      "replacement": "0x3942C268",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1768",
+      "replacement": "0x340004A8",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E176C",
+      "replacement": "0x52800000",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1770",
+      "replacement": "0xAA1F03E1",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1774",
+      "replacement": "0x941708CF",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1778",
+      "replacement": "0x36000420",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E177C",
+      "replacement": "0xB00213E8",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1780",
+      "replacement": "0xF9461D08",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1784",
+      "replacement": "0xB40003C8",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1788",
+      "replacement": "0xF9400100",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E178C",
+      "replacement": "0xB4000380",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1790",
+      "replacement": "0x94399DCC",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1794",
+      "replacement": "0xB4000340",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1798",
+      "replacement": "0x3940E008",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E179C",
+      "replacement": "0x34000308",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17A0",
+      "replacement": "0xF9400C08",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17A4",
+      "replacement": "0xB40002C8",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17A8",
+      "replacement": "0xB9401909",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17AC",
+      "replacement": "0x34000289",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17B0",
+      "replacement": "0x91010108",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17B4",
+      "replacement": "0x5280804A",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17B8",
+      "replacement": "0xB941226B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17BC",
+      "replacement": "0x3700006B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17C0",
+      "replacement": "0x3708004B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17C4",
+      "replacement": "0x72A0002A",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17C8",
+      "replacement": "0x5280000B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17CC",
+      "replacement": "0xF940010C",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17D0",
+      "replacement": "0x8A0A018D",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17D4",
+      "replacement": "0xAA0D016B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17D8",
+      "replacement": "0x8A2A018C",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17DC",
+      "replacement": "0xF900010C",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17E0",
+      "replacement": "0x91014108",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17E4",
+      "replacement": "0x71000529",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17E8",
+      "replacement": "0x54FFFF21",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17EC",
+      "replacement": "0xB400008B",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17F0",
+      "replacement": "0xAA1303E0",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17F4",
+      "replacement": "0xAA1F03E1",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17F8",
+      "replacement": "0x94131E9A",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E17FC",
+      "replacement": "0xA9424FF4",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1800",
+      "replacement": "0xF9400BF5",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1804",
+      "replacement": "0xA8C37BFD",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E1808",
+      "replacement": "0xD65F03C0",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E180C",
+      "replacement": "0xD503201F",
+      "description": "Offline player grid: native direct cancel via B or Minus; consume once"
+    },
+    {
+      "address": "0x017E6610",
+      "replacement": "0x52800802",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6614",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017E668C",
+      "replacement": "0x1400001E",
+      "description": "Character select: exactly one face action per slot/frame; submit takes priority"
+    },
+    {
+      "address": "0x017E6690",
+      "replacement": "0x52800822",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6698",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017E6708",
+      "replacement": "0x52800A22",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6710",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017E6730",
+      "replacement": "0x52800A42",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6738",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017E6758",
+      "replacement": "0x52800A62",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6760",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017E6780",
+      "replacement": "0x52800A02",
+      "description": "Character selection: own fresh normalized input"
+    },
+    {
+      "address": "0x017E6788",
+      "replacement": "0x11240261",
+      "description": "Character selection: own player slot + raw selector"
+    },
+    {
+      "address": "0x017EE220",
+      "replacement": "0x2A1403E1",
+      "description": "Offline room reset: player index argument"
+    },
+    {
+      "address": "0x017EE224",
+      "replacement": "0x940001BB",
+      "description": "Offline room reset: call live isConnectController"
+    },
+    {
+      "address": "0x017EE228",
+      "replacement": "0x52000000",
+      "description": "Offline room reset: connected => Human (0), disconnected => CPU (1)"
+    },
+    {
+      "address": "0x0189C7EC",
+      "replacement": "0x52810001",
+      "description": "Main menu utility: shared input"
+    },
+    {
+      "address": "0x0189C840",
+      "replacement": "0x52810001",
+      "description": "Main menu secondary: shared input"
+    },
+    {
+      "address": "0x0189C860",
+      "replacement": "0x52810001",
+      "description": "Main menu auxiliary: shared input"
+    },
+    {
+      "address": "0x018F5440",
+      "replacement": "0x52800802",
+      "description": "Offline repeat submit trigger: normalized physical button trigger"
+    },
+    {
+      "address": "0x018F5448",
+      "replacement": "0x52810021",
+      "description": "Offline repeat submit trigger: any player raw trigger"
+    },
+    {
+      "address": "0x018F5464",
+      "replacement": "0x52800002",
+      "description": "Shared repeat: normalized held A"
+    },
+    {
+      "address": "0x018F546C",
+      "replacement": "0x52810021",
+      "description": "Shared repeat: normalized held A"
+    },
+    {
+      "address": "0x01B1266C",
+      "replacement": "0x52800862",
+      "description": "Standby utility: normalized Y trigger"
+    },
+    {
+      "address": "0x01B12670",
+      "replacement": "0x11240281",
+      "description": "Standby utility: same player raw selector"
+    },
+    {
+      "address": "0x01C323DC",
+      "replacement": "0x52800942",
+      "description": "Battle pause: normalized Minus trigger"
+    },
+    {
+      "address": "0x01C323E0",
+      "replacement": "0x52810021",
+      "description": "Battle pause: any connected phone"
+    },
+    {
+      "address": "0x01C332F8",
+      "replacement": "0x52800942",
+      "description": "Battle pause: normalized Minus trigger"
+    },
+    {
+      "address": "0x01C332FC",
+      "replacement": "0x52810021",
+      "description": "Battle pause: any connected phone"
+    },
+    {
+      "address": "0x01C3332C",
+      "replacement": "0x52800942",
+      "description": "Battle pause: normalized Minus trigger"
+    },
+    {
+      "address": "0x01C33330",
+      "replacement": "0x52810021",
+      "description": "Battle pause: any connected phone"
+    },
+    {
+      "address": "0x01E6B810",
+      "replacement": "0x52800942",
+      "description": "Shared UI pause/settings: physical Minus"
+    },
+    {
+      "address": "0x01E6B818",
+      "replacement": "0x52810021",
+      "description": "Shared UI pause/settings: physical Minus"
+    },
+    {
+      "address": "0x01F4E670",
+      "replacement": "0xB9401008",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E674",
+      "replacement": "0x7100091F",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E678",
+      "replacement": "0x540002C1",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E67C",
+      "replacement": "0x71001C3F",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E680",
+      "replacement": "0x540000C9",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E684",
+      "replacement": "0x51006C29",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E688",
+      "replacement": "0x71001D3F",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E68C",
+      "replacement": "0x54000228",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E690",
+      "replacement": "0x52860428",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E694",
+      "replacement": "0x14000003",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E698",
+      "replacement": "0x2A0103E9",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E69C",
+      "replacement": "0x52840628",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6A0",
+      "replacement": "0x7100113F",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6A4",
+      "replacement": "0x540000E2",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6A8",
+      "replacement": "0x531E7529",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6AC",
+      "replacement": "0x1AC92508",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6B0",
+      "replacement": "0x12000D08",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6B4",
+      "replacement": "0x52800020",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6B8",
+      "replacement": "0x1AC82000",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6BC",
+      "replacement": "0xD65F03C0",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6C0",
+      "replacement": "0x11002129",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6C4",
+      "replacement": "0x52800220",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6C8",
+      "replacement": "0x1AC92000",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6CC",
+      "replacement": "0xD65F03C0",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6D0",
+      "replacement": "0xF9400C08",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6D4",
+      "replacement": "0xB40000E8",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6D8",
+      "replacement": "0xB9401909",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6DC",
+      "replacement": "0x6B09003F",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6E0",
+      "replacement": "0x54000082",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6E4",
+      "replacement": "0x8B214D08",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6E8",
+      "replacement": "0xF9401100",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6EC",
+      "replacement": "0xD65F03C0",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6F0",
+      "replacement": "0xAA1F03E0",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F4E6F4",
+      "replacement": "0xD65F03C0",
+      "description": "KeyConfig::getCode: fixed Joy-Con core action and stick masks; retain other mappings"
+    },
+    {
+      "address": "0x01F64618",
+      "replacement": "0x52810021",
+      "description": "Common UI confirm: any player raw trigger"
+    },
+    {
+      "address": "0x01F6461C",
+      "replacement": "0x52800802",
+      "description": "Common UI confirm: normalized physical button trigger"
+    },
+    {
+      "address": "0x01F646C4",
+      "replacement": "0x52810021",
+      "description": "Common UI back: any player raw trigger"
+    },
+    {
+      "address": "0x01F646C8",
+      "replacement": "0x52800822",
+      "description": "Common UI back: normalized physical button trigger"
+    },
+    {
+      "address": "0x01F64B28",
+      "replacement": "0x52800242",
+      "description": "Shared menu held stick: right"
+    },
+    {
+      "address": "0x01F64B30",
+      "replacement": "0x52810021",
+      "description": "Shared menu direction: right"
+    },
+    {
+      "address": "0x01F64B54",
+      "replacement": "0x52800202",
+      "description": "Shared menu held stick: left"
+    },
+    {
+      "address": "0x01F64B5C",
+      "replacement": "0x52810021",
+      "description": "Shared menu direction: left"
+    },
+    {
+      "address": "0x01F64B80",
+      "replacement": "0x52800262",
+      "description": "Shared menu held stick: down"
+    },
+    {
+      "address": "0x01F64B88",
+      "replacement": "0x52810021",
+      "description": "Shared menu direction: down"
+    },
+    {
+      "address": "0x01F64BAC",
+      "replacement": "0x52800222",
+      "description": "Shared menu held stick: up"
+    },
+    {
+      "address": "0x01F64BB4",
+      "replacement": "0x52810021",
+      "description": "Shared menu direction: up"
+    },
+    {
+      "address": "0x01F64CD8",
+      "replacement": "0x52800202",
+      "description": "Shared menu: held direction repeat"
+    },
+    {
+      "address": "0x01F64CE0",
+      "replacement": "0x52800222",
+      "description": "Shared menu: held direction repeat"
+    },
+    {
+      "address": "0x01F64CE8",
+      "replacement": "0x52800242",
+      "description": "Shared menu: held direction repeat"
+    },
+    {
+      "address": "0x01F64CF0",
+      "replacement": "0x52810021",
+      "description": "Shared menu: held raw input"
+    },
+    {
+      "address": "0x01F64CFC",
+      "replacement": "0x52810021",
+      "description": "Shared menu: held raw input"
+    },
+    {
+      "address": "0x01F64D00",
+      "replacement": "0x52800262",
+      "description": "Shared menu: held direction repeat"
+    },
+    {
+      "address": "0x02135520",
+      "replacement": "0xD65F03C0",
+      "description": "Startup: skip informational autosave notice only"
+    },
+    {
+      "address": "0x02135958",
+      "replacement": "0x52810001",
+      "description": "Title menu: shared input"
+    },
+    {
+      "address": "0x021359BC",
+      "replacement": "0x52800802",
+      "description": "Title advance: normalized physical button trigger"
+    },
+    {
+      "address": "0x021359C4",
+      "replacement": "0x52810021",
+      "description": "Title advance: any player raw trigger"
+    },
+    {
+      "address": "0x021A5C08",
+      "replacement": "0x52800942",
+      "description": "Battle pause: normalized Minus trigger"
+    },
+    {
+      "address": "0x021A5C10",
+      "replacement": "0x52810021",
+      "description": "Battle pause: any connected phone"
+    },
+    {
+      "address": "0x02225D00",
+      "replacement": "0x52800802",
+      "description": "Repeat submit trigger: normalized physical button trigger"
+    },
+    {
+      "address": "0x02225D08",
+      "replacement": "0x52810021",
+      "description": "Repeat submit trigger: any player raw trigger"
+    },
+    {
+      "address": "0x02225D24",
+      "replacement": "0x52800002",
+      "description": "Shared repeat: normalized held A"
+    },
+    {
+      "address": "0x02225D2C",
+      "replacement": "0x52810021",
+      "description": "Shared repeat: normalized held A"
+    },
+    {
+      "address": "0x023570CC",
+      "replacement": "0x3940E288",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570D0",
+      "replacement": "0x34000468",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570D4",
+      "replacement": "0xB9401261",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570D8",
+      "replacement": "0xF9400E88",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570DC",
+      "replacement": "0xB4000408",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570E0",
+      "replacement": "0xB9401909",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570E4",
+      "replacement": "0x6B09003F",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570E8",
+      "replacement": "0x540003A2",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570EC",
+      "replacement": "0x52800A0A",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570F0",
+      "replacement": "0x9BAA2028",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570F4",
+      "replacement": "0xF9402109",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570F8",
+      "replacement": "0xF940250A",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x023570FC",
+      "replacement": "0xF9401D08",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357100",
+      "replacement": "0x5300012B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357104",
+      "replacement": "0x331A016B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357108",
+      "replacement": "0x331F010B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x0235710C",
+      "replacement": "0x53030D2C",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357110",
+      "replacement": "0x331E018B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357114",
+      "replacement": "0x5302092C",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357118",
+      "replacement": "0x331D018B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x0235711C",
+      "replacement": "0x5301052C",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357120",
+      "replacement": "0x331C018B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357124",
+      "replacement": "0x5301054C",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357128",
+      "replacement": "0x331B018B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x0235712C",
+      "replacement": "0xF9401288",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357130",
+      "replacement": "0xB4000128",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357134",
+      "replacement": "0xB9401909",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357138",
+      "replacement": "0x6B09003F",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x0235713C",
+      "replacement": "0x540000C2",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357140",
+      "replacement": "0x91008108",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357144",
+      "replacement": "0x8B215108",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357148",
+      "replacement": "0xF9400108",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x0235714C",
+      "replacement": "0x12196108",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357150",
+      "replacement": "0x2A08016B",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357154",
+      "replacement": "0xF81E83AB",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02357158",
+      "replacement": "0x14000001",
+      "description": "Battle player actions: normalized per-slot A/B/X/Y press/hold/release; retain supplemental native events"
+    },
+    {
+      "address": "0x02450CC0",
+      "replacement": "0x52800942",
+      "description": "Shared UI pause/settings: physical Minus"
+    },
+    {
+      "address": "0x02450CC8",
+      "replacement": "0x52810021",
+      "description": "Shared UI pause/settings: physical Minus"
+    },
+    {
+      "address": "0x02B15CA0",
+      "replacement": "0x3940E008",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CA4",
+      "replacement": "0x34000468",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CA8",
+      "replacement": "0x7101FC5F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CAC",
+      "replacement": "0x54000428",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CB0",
+      "replacement": "0x7120003F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CB4",
+      "replacement": "0x540000A8",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CB8",
+      "replacement": "0xF9401008",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CBC",
+      "replacement": "0x5280020A",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CC0",
+      "replacement": "0x5280040B",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CC4",
+      "replacement": "0x14000004",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CC8",
+      "replacement": "0xF9400C08",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CCC",
+      "replacement": "0x52800A0A",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CD0",
+      "replacement": "0x5280070B",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CD4",
+      "replacement": "0xB40002E8",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CD8",
+      "replacement": "0xB9401909",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CDC",
+      "replacement": "0x340002A9",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CE0",
+      "replacement": "0x36300042",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CE4",
+      "replacement": "0x9100216B",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CE8",
+      "replacement": "0x8B0B0108",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CEC",
+      "replacement": "0x7120003F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CF0",
+      "replacement": "0x54000140",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CF4",
+      "replacement": "0x7120043F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CF8",
+      "replacement": "0x54000100",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15CFC",
+      "replacement": "0x7124003F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D00",
+      "replacement": "0x54000043",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D04",
+      "replacement": "0x51240021",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D08",
+      "replacement": "0x6B09003F",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D0C",
+      "replacement": "0x54000122",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D10",
+      "replacement": "0x9BAA2028",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D14",
+      "replacement": "0x52800029",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D18",
+      "replacement": "0xF940010B",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D1C",
+      "replacement": "0x9AC2256B",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D20",
+      "replacement": "0x370000CB",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D24",
+      "replacement": "0x8B0A0108",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D28",
+      "replacement": "0x71000529",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D2C",
+      "replacement": "0x54FFFF61",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D30",
+      "replacement": "0x52800000",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D34",
+      "replacement": "0xD65F03C0",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D38",
+      "replacement": "0x52800020",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B15D3C",
+      "replacement": "0xD65F03C0",
+      "description": "Input reader: indexed raw character select plus native and shared events"
+    },
+    {
+      "address": "0x02B17A40",
+      "replacement": "0x1E2E100C",
+      "description": "Joy-Con Left: no second stick rotation"
+    },
+    {
+      "address": "0x02B17A50",
+      "replacement": "0x1E2703EF",
+      "description": "Joy-Con Left: no second stick rotation"
+    },
+    {
+      "address": "0x02B17A54",
+      "replacement": "0x1E2703EE",
+      "description": "Joy-Con Left: no second stick rotation"
+    },
+    {
+      "address": "0x02B19094",
+      "replacement": "0x52800021",
+      "description": "Joy-Con Left: accept native face-bit fallback"
+    },
+    {
+      "address": "0x02B19098",
+      "replacement": "0x52800042",
+      "description": "Left Joy-Con fallback: native A (host Circle) normalizes to B, matching DpadLeft"
+    },
+    {
+      "address": "0x02B190C0",
+      "replacement": "0x52800041",
+      "description": "Joy-Con Left: accept native face-bit fallback"
+    },
+    {
+      "address": "0x02B190C4",
+      "replacement": "0x52800022",
+      "description": "Left Joy-Con fallback: native B (host Cross) normalizes to A, matching DpadDown"
+    },
+    {
+      "address": "0x02B190EC",
+      "replacement": "0x52800081",
+      "description": "Joy-Con Left: accept native face-bit fallback"
+    },
+    {
+      "address": "0x02B190F0",
+      "replacement": "0x52800082",
+      "description": "Joy-Con Left: preserve fallback face bit"
+    },
+    {
+      "address": "0x02B19118",
+      "replacement": "0x52800101",
+      "description": "Joy-Con Left: accept native face-bit fallback"
+    },
+    {
+      "address": "0x02B1911C",
+      "replacement": "0x52800102",
+      "description": "Joy-Con Left: preserve fallback face bit"
+    }
+  ]
+}

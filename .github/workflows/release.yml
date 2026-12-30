@@ -1,0 +1,23 @@
+name: Build and release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: python3 test_bridge.py
+      - name: Publish latest experimental release if absent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.7 >/dev/null 2>&1; then
+            echo "Release already exists; not replacing it."
+          else
+            gh release create v0.7 dist/8PM-SMBR2-v0.7.zip --target "${GITHUB_SHA}" --title "8PM SMBR2 v0.7" --prerelease --notes-file RELEASE.md
+          fi

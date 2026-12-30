@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover">
+<title>2867149032-Custom_Controller-Super Bomberman R 2 - Auto8</title>
+<link rel="stylesheet" href="/controller/common-controller.css">
+<link rel="stylesheet" href="/controller/FlexController.css">
+<style>
+#controller-container {background:linear-gradient(145deg,#0b1426,#151f37 50%,#0a1322)!important;color:#f2f7ff}
+#controller-container .section-bg {box-shadow:none!important}
+#controller-container #bg-left {background:radial-gradient(circle at 50% 55%,#2f537c65,transparent 62%),linear-gradient(150deg,#1b3150,#101d32)!important;border-right:1px solid #496380}
+#controller-container #bg-center {background:repeating-linear-gradient(135deg,#f5c64b0c 0 7px,transparent 7px 20px),linear-gradient(180deg,#28314b,#101829)!important}
+#controller-container #bg-right {background:radial-gradient(circle at 80% 50%,#3a46655c,transparent 80%),linear-gradient(150deg,#17273e,#111c2e)!important;border-left:1px solid #496380}
+#controller-container .control-button {box-sizing:border-box;color:#fff!important;font-weight:900!important;letter-spacing:.025em;line-height:1.04;white-space:pre-line!important;overflow-wrap:normal!important;padding:0 3px!important;text-shadow:0 2px 2px #0008;border:2px solid #8297b5!important;background:linear-gradient(145deg,#4c6587,#243755 80%)!important;box-shadow:0 5px 0 #070d18,0 8px 13px #0007,inset 0 1px 0 #ffffff42!important}
+#controller-container .control-button.square {border-radius:14px}
+#controller-container .control-button[data-command="A"] {background:radial-gradient(circle at 30% 20%,#ff8771,#db4542 55%,#a0212b)!important;border-color:#ffa18f!important}
+#controller-container .control-button[data-command="B"] {background:linear-gradient(145deg,#43b89f,#166457)!important;border-color:#88edd0!important}
+#controller-container .control-button[data-command="X"] {background:linear-gradient(145deg,#52a6ec,#285799)!important;border-color:#8dd7ff!important}
+#controller-container .control-button[data-command="Y"] {background:linear-gradient(145deg,#a38ce8,#533793)!important;border-color:#cebcff!important}
+#controller-container .control-button[data-command="L1"],#controller-container .control-button[data-command="R1"] {background:linear-gradient(155deg,#ffe59a,#eeb837 62%,#c68a1c)!important;color:#241a0b!important;text-shadow:none;border-color:#fff0a8!important;box-shadow:0 5px 0 #8b5a0e,0 8px 20px #efad3028,inset 0 2px 0 #fff8!important}
+/* Both connected button hitboxes are identical; keep both in the native input engine. */
+#controller-container .control-button[data-command="L1"] {opacity:0!important}
+#controller-container .control-button.active {filter:brightness(1.22);box-shadow:0 1px 0 #07101d,inset 0 3px 8px #0006!important}
+#controller-container .control-button .button-label,#controller-container .control-button::before,#controller-container .control-button::after{display:none!important}
+#controller-container #left-joystick-container {box-sizing:border-box;background:radial-gradient(circle,#14273e 0 49%,#8aa8ca 50% 51%,#213b59 52% 67%,#45658a 68% 70%,#13243c 72%)!important;border:2px solid #7495b8;box-shadow:0 5px 0 #091321,0 8px 16px #0008,inset 0 1px 0 #fff3!important}
+#controller-container #left-joystick {box-sizing:border-box;background:radial-gradient(circle at 30% 25%,#fff,#dce7f5 59%,#94aac4 100%)!important;border:2px solid #edf5ff;box-shadow:0 4px 8px #0008!important}
+#controller-container #center-section-title {font-weight:900;letter-spacing:.02em;color:#ffe197!important;text-shadow:0 2px 2px #000;text-align:center}
+</style>
+</head>
+<body>
+<div id="controller-container" data-button-mapping="ps4" data-native-motion-passthrough="true" data-layout-instructions="Connect%20all%20eight%20phones%20before%20launch.%20Select%20eight%20players%20manually%20in%20Standard%20offline%20settings.%20Use%20the%20stick%20to%20move%20and%20navigate.%20A%20%3D%20select%20or%20bomb%3B%20B%20%3D%20back%20or%20skill%3B%20X%20%3D%20stop%3B%20Y%20%3D%20punch.%20If%20stuck%20in%20Players%2C%20tap%20B%20or%20MENU%20%2F%20BACK%20%28Minus%29%2C%20or%20tap%20left%20at%20the%20left%20edge.%20Minus%20opens%20the%20sidebar%20utility%20when%20outside%20the%20grid.%20HOLD%20JOIN%20sends%20SL%20%2B%20SR%20if%20pairing%20appears.%20Character%20selection%20and%20gameplay%20use%20each%20phone%20independently.%20Requires%20Bomberman%20Auto8%20v0.5.">
+<div id="left-section" class="controller-section" data-aspect-ratio="0.7">
+<div id="left-joystick-container" class="joystick-container" data-pos="0, 0.02" data-size="0.86" data-joystick="left" style="width:149.64px;height:149.64px;left:12.18px;top:47.44px;"><div class="joystick-nub" id="left-joystick" style="width:50%;height:50%;"></div></div>
+</div>
+<div id="center-section" class="controller-section" data-max-width="0.30" data-min-width="0.18">
+<div class="control-button controller square" data-pos="0, 0.32" data-size="0.82,0.34" data-command="L1" data-user-label="HOLD JOIN" data-font-ratio="0.31" data-connected-buttons="R1" style="width:159.08px;height:65.96px;left:17.46px;top:59.98px;font-size:20.45px;--show-command-label:none;--show-secondary-label:none;">HOLD JOIN</div>
+<div class="control-button controller square" data-pos="0, 0.32" data-size="0.82,0.34" data-command="R1" data-user-label="HOLD JOIN" data-font-ratio="0.31" data-connected-buttons="L1" style="width:159.08px;height:65.96px;left:17.46px;top:59.98px;font-size:20.45px;--show-command-label:none;--show-secondary-label:none;">HOLD JOIN</div>
+<div class="control-button controller square" data-pos="0, -0.42" data-size="0.67,0.28" data-command="Select" data-user-label="MENU / BACK" data-font-ratio="0.26"  style="width:129.98px;height:54.32px;left:32.01px;top:137.58px;font-size:14.12px;--show-command-label:none;--show-secondary-label:none;">MENU / BACK</div>
+<div id="center-section-title" class="positioned-text" data-pos="0, 0.10" data-anchor="0,-1" data-font-size="7.6" style="color:#ffe197;text-align:center;font-size:14.7px;left:0;top:220px;position:absolute;">BOMBERMAN R 2<br>8 PLAYER</div>
+</div>
+<div id="right-section" class="controller-section" data-aspect-ratio="0.7">
+<div class="control-button controller square" data-pos="-0.48, 0.4" data-size="0.43,0.37" data-command="X" data-user-label="Y / PUNCH" data-font-ratio="0.18"  style="width:74.82px;height:64.38px;left:7.83px;top:57.01px;font-size:14.81px;--show-command-label:none;--show-secondary-label:none;">Y / PUNCH</div>
+<div class="control-button controller square" data-pos="0.48, 0.4" data-size="0.43,0.37" data-command="Y" data-user-label="X / STOP" data-font-ratio="0.18"  style="width:74.82px;height:64.38px;left:91.35px;top:57.01px;font-size:12.23px;--show-command-label:none;--show-secondary-label:none;">X / STOP</div>
+<div class="control-button controller " data-pos="-0.48, -0.51" data-size="0.45" data-command="A" data-user-label="A / BOMB" data-font-ratio="0.18"  style="width:78.30px;height:78.30px;left:6.09px;top:129.22px;font-size:22.71px;--show-command-label:none;--show-secondary-label:none;">A / BOMB</div>
+<div class="control-button controller " data-pos="0.48, -0.51" data-size="0.45" data-command="B" data-user-label="B / SKILL" data-font-ratio="0.18"  style="width:78.30px;height:78.30px;left:89.61px;top:129.22px;font-size:18.79px;--show-command-label:none;--show-secondary-label:none;">B / SKILL</div>
+</div>
+</div>
+<script src="/controller/FlexController.js"></script>
+<script>if (typeof window.initFlexController === 'function') { initFlexController(); }</script>
+</body>
+</html>
